@@ -8,24 +8,29 @@
     </title>
     <description>
         <en>
-            <![CDATA[ This is a modified version of the More Visual Animals mod by Arrow-kb, a standalone module from RealisticLivestock.
+            <![CDATA[
+Shows more of your animals: raises how many animals each husbandry shows, well beyond the game's default.
 
-Increases the visual animal cap to 200 per placeable. Does nothing if RealisticLivestock is enabled. Slider to change the max limit of visual animals can be accessed with Shift+T.
+Set the limit in a slider dialog, or let the Recommended button pick one for your PC's performance profile. Only what you see changes: herd sizes, food, and production stay the same.
 
-Singleplayer only.
+This is Ritter's version of Arrow-kb's More Visual Animals, which Arrow-kb no longer develops.
 
 Features:
-- Up to 200 visible animals per husbandry
-- In-game slider (Shift+T) to adjust the visual animal limit
-- Recommended button suggests a limit based on your PC's performance profile
-- Settings persist across sessions
-- Automatically disables when RealisticLivestock, RealisticLivestockRM, MoreVisualAnimals, or EnhancedLivestock is active
+- More visible animals in every husbandry
+- Slider dialog to set the limit (Shift+T, changeable under Controls); Apply updates every husbandry at once
+- Recommended button that suggests a limit for your PC's performance profile
+- Your limit is saved once and applies in every savegame
+- Works alongside mods that change how you enter vehicles, such as CabCinematic
 
-Changes from the original mod:
-- Added compatibility check for multiple conflicting mods
-- Fixed compatibility with other mods that hook into vehicle enter logic (e.g. CabCinematic)
+Credits:
+- Based on Arrow-kb's More Visual Animals (v1.0.0.0, GPL-3), a standalone module of Arrow-kb's Realistic Livestock
 
-Source code: https://github.com/rittermod/FS25_MoreVisualAnimalsRM
+Notes:
+- Turns itself off when FS25_RealisticLivestock, FS25_RealisticLivestockRM, FS25_EnhancedLivestock, or FS25_MoreVisualAnimals is loaded
+- Singleplayer only
+- Higher limits can lower your frame rate
+
+Source code and issue tracker: https://github.com/rittermod/FS25_MoreVisualAnimalsRM
 
 Changelog
 
@@ -40,72 +45,6 @@ Changelog
 - Released the original More Visual Animals mod by Arrow-kb
 ]]>
         </en>
-        <de>
-            <![CDATA[ Dies ist eine modifizierte Version des More Visual Animals Mods von Arrow-kb, ein eigenständiges Modul von RealisticLivestock.
-
-Erhöht die Anzahl der sichtbaren Tiere pro Platzierung auf 200. Hat keine Wirkung, wenn RealisticLivestock aktiviert ist. Der Schieberegler zum Ändern der maximalen Anzahl sichtbarer Tiere kann mit Shift+T aufgerufen werden.
-
-Nur Einzelspieler.
-
-Funktionen:
-- Bis zu 200 sichtbare Tiere pro Tierhaltung
-- Schieberegler im Spiel (Shift+T) zum Anpassen der Anzahl sichtbarer Tiere
-- Empfohlen-Taste schlägt ein Limit basierend auf dem Leistungsprofil deines PCs vor
-- Einstellungen bleiben über Sitzungen hinweg erhalten
-- Deaktiviert sich automatisch, wenn RealisticLivestock, RealisticLivestockRM, MoreVisualAnimals oder EnhancedLivestock aktiv ist
-
-Änderungen gegenüber dem Originalmod:
-- Kompatibilitätsprüfung für mehrere konfliktierende Mods hinzugefügt
-- Kompatibilitätsproblem mit anderen Mods behoben, die sich in die Fahrzeug-Einstiegslogik einklinken (z.B. CabCinematic)
-
-Quellcode: https://github.com/rittermod/FS25_MoreVisualAnimalsRM
-
-Änderungsprotokoll
-
-1.0.1.1:
-- Kompatibilitätsprüfung für MoreVisualAnimals, RealisticLivestockRM und EnhancedLivestock hinzugefügt (Mod deaktiviert sich automatisch, wenn einer dieser Mods aktiv ist)
-
-1.0.1.0:
-- Erste Ritter-Version (basierend auf More Visual Animals von Arrow-kb)
-- Kompatibilität mit anderen Mods behoben, die sich in die Fahrzeug-Einstiegslogik einklinken (z.B. CabCinematic)
-
-1.0.0.1:
-- Original More Visual Animals Mod von Arrow-kb
-]]>
-        </de>
-        <fr>
-            <![CDATA[ Ceci est une version modifiée du mod More Visual Animals d'Arrow-kb, un module autonome de RealisticLivestock.
-
-Augmente la limite visuelle d'animaux à 200 par emplacement. N'a aucun effet si RealisticLivestock est activé. Le curseur permettant de modifier la limite maximale d'animaux visibles est accessible à l'aide de la combinaison de touches Shift+T.
-
-Solo uniquement.
-
-Fonctionnalités:
-- Jusqu'à 200 animaux visibles par élevage
-- Curseur en jeu (Shift+T) pour ajuster la limite d'animaux visibles
-- Bouton Recommandé suggère une limite basée sur le profil de performance de votre PC
-- Les paramètres sont conservés entre les sessions
-- Se désactive automatiquement lorsque RealisticLivestock, RealisticLivestockRM, MoreVisualAnimals ou EnhancedLivestock est actif
-
-Modifications par rapport au mod original:
-- Ajout d'une vérification de compatibilité pour plusieurs mods en conflit
-- Correction de la compatibilité avec d'autres mods qui modifient la logique d'entrée dans les véhicules (ex. CabCinematic)
-
-Code source: https://github.com/rittermod/FS25_MoreVisualAnimalsRM
-
-Journal des modifications
-
-1.0.1.1:
-- Ajout d'une vérification de compatibilité pour MoreVisualAnimals, RealisticLivestockRM et EnhancedLivestock (le mod se désactive automatiquement si l'un de ces mods est actif)
-
-1.0.1.0:
-- Première version Ritter (basée sur More Visual Animals par Arrow-kb)
-- Correction de la compatibilité avec d'autres mods qui modifient la logique d'entrée dans les véhicules (ex. CabCinematic)
-
-1.0.0.1:
-- Mod original More Visual Animals par Arrow-kb
-]]>
-        </fr>
     </description>
     <iconFilename>icon_MoreVisualAnimals.dds</iconFilename>
     <multiplayer supported="false"/>
